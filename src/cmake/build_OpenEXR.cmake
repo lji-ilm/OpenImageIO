@@ -3,12 +3,12 @@
 # https://github.com/AcademySoftwareFoundation/OpenImageIO
 
 
-set_cache (OpenEXR_BUILD_VERSION 3.5.2 "OpenEXR version for local builds")
+set_cache (OpenEXR_BUILD_VERSION 3.4.13 "OpenEXR version for local builds")
 set_cache (OpenEXR_GIT_REPOSITORY "https://github.com/AcademySoftwareFoundation/OpenEXR"
            "Repo to use" ADVANCED)
 set_cache (OpenEXR_GIT_TAG "v${OpenEXR_BUILD_VERSION}"
            "Specific git tag to build" ADVANCED)
-set_cache (OpenEXR_GIT_COMMIT "69b2604fc76e370615438bdc8d2cd95b9349c12e"
+set_cache (OpenEXR_GIT_COMMIT "c1194b2cb23a1bdf76fe5e756b22e8436b9a98c9"
            "Expected git commit hash corresponding to the tag" ADVANCED)
 set_cache (OpenEXR_BUILD_SHARED_LIBS ${LOCAL_BUILD_SHARED_LIBS_DEFAULT}
            "Should a local OpenEXR build, if necessary, build shared libraries" ADVANCED)
